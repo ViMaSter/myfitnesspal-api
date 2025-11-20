@@ -86,7 +86,7 @@
     "@semantic-release/git": "^10.0.1",
     "@semantic-release/github": "^11.0.3",
     "conventional-changelog-conventionalcommits": "^9.0.0",
-    "semantic-release": "^24.2.5"
+    "semantic-release": "^25.0.2"
   },
   "dependencies": {
     "jsonwebtoken": "^9.0.2",
